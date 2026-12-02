@@ -715,3 +715,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-01 20:22:40,BR,diesel,6.995,BRL,BRL/litre,2026-11-27,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos
 2026-12-02 00:22:35,BR,petrol,6.57,BRL,BRL/litre,2026-11-27,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos
 2026-12-02 00:22:35,BR,diesel,6.995,BRL,BRL/litre,2026-11-27,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos
+2026-12-02 04:22:57,BR,petrol,6.57,BRL,BRL/litre,2026-11-27,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos
+2026-12-02 04:22:57,BR,diesel,6.995,BRL,BRL/litre,2026-11-27,https://www.gov.br/anp/pt-br/centrais-de-conteudo/dados-abertos
