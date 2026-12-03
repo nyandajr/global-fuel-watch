@@ -747,3 +747,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-03 08:22:11,FR,petrol,1.912,EUR,EUR/litre,2026-12-03,https://www.prix-carburants.gouv.fr
 2026-12-03 12:22:11,FR,diesel,2.047,EUR,EUR/litre,2026-12-03,https://www.prix-carburants.gouv.fr
 2026-12-03 12:22:11,FR,petrol,1.913,EUR,EUR/litre,2026-12-03,https://www.prix-carburants.gouv.fr
+2026-12-03 16:22:12,FR,diesel,2.047,EUR,EUR/litre,2026-12-03,https://www.prix-carburants.gouv.fr
+2026-12-03 16:22:12,FR,petrol,1.913,EUR,EUR/litre,2026-12-03,https://www.prix-carburants.gouv.fr
