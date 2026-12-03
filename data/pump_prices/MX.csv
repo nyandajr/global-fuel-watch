@@ -743,3 +743,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-03 12:22:39,MX,diesel,26.963,MXN,MXN/litre,2026-12-03,https://publicacionexterna.azurewebsites.net/publicaciones/prices
 2026-12-03 16:22:42,MX,petrol,23.685,MXN,MXN/litre,2026-12-03,https://publicacionexterna.azurewebsites.net/publicaciones/prices
 2026-12-03 16:22:42,MX,diesel,26.963,MXN,MXN/litre,2026-12-03,https://publicacionexterna.azurewebsites.net/publicaciones/prices
+2026-12-03 20:22:40,MX,petrol,23.685,MXN,MXN/litre,2026-12-03,https://publicacionexterna.azurewebsites.net/publicaciones/prices
+2026-12-03 20:22:40,MX,diesel,26.963,MXN,MXN/litre,2026-12-03,https://publicacionexterna.azurewebsites.net/publicaciones/prices
