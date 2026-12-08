@@ -799,3 +799,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-08 12:22:54,NO,diesel,27.26,NOK,NOK/litre,2026-10-01,https://www.ssb.no/en/statbank/table/09654
 2026-12-08 16:22:48,NO,petrol,25.67,NOK,NOK/litre,2026-10-01,https://www.ssb.no/en/statbank/table/09654
 2026-12-08 16:22:48,NO,diesel,27.26,NOK,NOK/litre,2026-10-01,https://www.ssb.no/en/statbank/table/09654
+2026-12-08 20:22:55,NO,petrol,25.67,NOK,NOK/litre,2026-10-01,https://www.ssb.no/en/statbank/table/09654
+2026-12-08 20:22:55,NO,diesel,27.26,NOK,NOK/litre,2026-10-01,https://www.ssb.no/en/statbank/table/09654
