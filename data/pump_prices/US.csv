@@ -817,3 +817,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-09 04:22:30,US,diesel,5.286,USD,USD/gallon,2026-12-07,https://www.eia.gov/petroleum/gasdiesel/
 2026-12-09 08:22:07,US,petrol,3.295,USD,USD/gallon,2026-12-07,https://www.eia.gov/petroleum/gasdiesel/
 2026-12-09 08:22:07,US,diesel,5.286,USD,USD/gallon,2026-12-07,https://www.eia.gov/petroleum/gasdiesel/
+2026-12-09 12:22:06,US,petrol,3.295,USD,USD/gallon,2026-12-07,https://www.eia.gov/petroleum/gasdiesel/
+2026-12-09 12:22:06,US,diesel,5.286,USD,USD/gallon,2026-12-07,https://www.eia.gov/petroleum/gasdiesel/
