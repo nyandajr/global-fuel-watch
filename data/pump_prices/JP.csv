@@ -819,3 +819,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-09 20:23:08,JP,diesel,161.5,JPY,JPY/litre,2026-12-07,https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html
 2026-12-10 00:22:56,JP,petrol,171.8,JPY,JPY/litre,2026-12-07,https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html
 2026-12-10 00:22:56,JP,diesel,161.5,JPY,JPY/litre,2026-12-07,https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html
+2026-12-10 04:24:19,JP,petrol,171.8,JPY,JPY/litre,2026-12-07,https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html
+2026-12-10 04:24:19,JP,diesel,161.5,JPY,JPY/litre,2026-12-07,https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html
