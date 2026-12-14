@@ -2846,3 +2846,5 @@ timestamp,commodity,price_usd,date,unit
 2026-12-13 16:52:04,brent,101.36,2026-12-08,USD/barrel
 2026-12-13 16:52:04,natural_gas,3.09,2026-12-08,USD/MMBtu
 2026-12-13 20:52:03,brent,101.36,2026-12-08,USD/barrel
+2026-12-14 00:52:04,brent,101.36,2026-12-08,USD/barrel
+2026-12-14 00:52:04,natural_gas,3.09,2026-12-08,USD/MMBtu
