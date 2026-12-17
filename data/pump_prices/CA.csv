@@ -433,3 +433,4 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2026-12-17 04:23:10,CA,petrol,1.55,CAD,CAD/litre,2026-11-01,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101
 2026-12-17 08:22:14,CA,petrol,1.55,CAD,CAD/litre,2026-11-01,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101
 2026-12-17 12:22:12,CA,petrol,1.55,CAD,CAD/litre,2026-11-01,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101
+2026-12-17 16:22:12,CA,petrol,1.55,CAD,CAD/litre,2026-11-01,https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000101
