@@ -2917,3 +2917,5 @@ timestamp,commodity,price_usd,date,unit
 2026-12-23 00:52:03,wti,77.73,2026-12-15,USD/barrel
 2026-12-23 04:52:04,brent,83.33,2026-12-15,USD/barrel
 2026-12-23 04:52:04,natural_gas,3.29,2026-12-15,USD/MMBtu
+2026-12-23 08:52:03,brent,83.33,2026-12-15,USD/barrel
+2026-12-23 08:52:03,natural_gas,3.29,2026-12-15,USD/MMBtu
