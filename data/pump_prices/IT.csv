@@ -905,3 +905,6 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2027-01-02 08:22:54,IT,petrol,1.921,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 2027-01-02 08:22:54,IT,diesel,2.172,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
 2027-01-02 08:22:54,IT,lpg,0.845,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+2027-01-02 12:22:51,IT,petrol,1.921,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+2027-01-02 12:22:51,IT,diesel,2.172,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
+2027-01-02 12:22:51,IT,lpg,0.845,EUR,EUR/litre,2027-01-01,https://www.mimit.gov.it/it/open-data/elenco-open-data/carburanti-prezzi-praticati-e-anagrafica-degli-impianti
