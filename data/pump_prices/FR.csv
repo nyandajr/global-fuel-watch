@@ -1083,3 +1083,5 @@ timestamp,country,fuel_type,price,currency,unit,date,source
 2027-01-02 08:22:13,FR,petrol,1.908,EUR,EUR/litre,2027-01-02,https://www.prix-carburants.gouv.fr
 2027-01-02 12:22:11,FR,diesel,1.947,EUR,EUR/litre,2027-01-02,https://www.prix-carburants.gouv.fr
 2027-01-02 12:22:11,FR,petrol,1.908,EUR,EUR/litre,2027-01-02,https://www.prix-carburants.gouv.fr
+2027-01-02 16:22:10,FR,diesel,1.947,EUR,EUR/litre,2027-01-02,https://www.prix-carburants.gouv.fr
+2027-01-02 16:22:10,FR,petrol,1.908,EUR,EUR/litre,2027-01-02,https://www.prix-carburants.gouv.fr
